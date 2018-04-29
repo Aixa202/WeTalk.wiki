@@ -29,7 +29,9 @@ We also want to incorporate the game factor, reputation points to 'unlock' level
 ##  What we need now:
 
 Have our functional prototype, and start working in open source.
+
 -Registration and functional profiles.
+
 -Publications and functional comments
 
 
