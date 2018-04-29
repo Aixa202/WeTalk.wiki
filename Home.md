@@ -20,7 +20,7 @@ It is a forum or anonymous community, where adolescents can ask questions relate
 This application has a completely anonymous and personalized registration system. We have a first prototype finished but NOT functional.
 
 
-### in the future.
+### In the future.
 
 We hope our application can be used in classrooms and by teenagers with learning motives.
 We also want to incorporate the game factor, reputation points to 'unlock' levels or non-public sections of the app and predetermined answers.
